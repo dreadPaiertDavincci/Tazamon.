@@ -43,11 +43,11 @@
 
 | المعمارية التفصيلية | المعالجات المدعومة | الصيغة | الحجم | التحميل المباشر |
 | :--- | :--- | :---: | :---: | :---: |
-| **`win-x64`** (64-bit) | معالجات **Intel** و**AMD** القياسية | `Setup.exe` | `44.35 MB` | [![تحميل Windows x64](https://img.shields.io/badge/⬇_تحميل_مباشر-Windows_x64_(Setup.exe)-EA580C?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-win-x64-Setup.exe) |
-| **`win-arm64`** (ARM 64-bit) | أجهزة **Snapdragon / Copilot+ PC** | `Setup.exe` | `41.88 MB` | [![تحميل Windows ARM64](https://img.shields.io/badge/⬇_تحميل_مباشر-Windows_ARM64_(Setup.exe)-1D4ED8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-win-arm64-Setup.exe) |
+| **`win-x64`** (64-bit) | معالجات **Intel** و**AMD** القياسية | `Setup.exe` | `44.35 MB` | [![تحميل Windows x64](https://img.shields.io/badge/⬇_تحميل_مباشر-Windows_x64_(Setup.exe)-EA580C?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./raw/main/downloads/Tazamon-1.0.0-win-x64-Setup.exe) |
+| **`win-arm64`** (ARM 64-bit) | أجهزة **Snapdragon / Copilot+ PC** | `Setup.exe` | `41.88 MB` | [![تحميل Windows ARM64](https://img.shields.io/badge/⬇_تحميل_مباشر-Windows_ARM64_(Setup.exe)-1D4ED8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./raw/main/downloads/Tazamon-1.0.0-win-arm64-Setup.exe) |
 
-- **رابط `win-x64` المباشر:** `https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-win-x64-Setup.exe`
-- **رابط `win-arm64` المباشر:** `https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-win-arm64-Setup.exe`
+- **رابط `win-x64` المباشر:** `https://github.com/dreadPaiertDavincci/Tazamon./raw/main/downloads/Tazamon-1.0.0-win-x64-Setup.exe`
+- **رابط `win-arm64` المباشر:** `https://github.com/dreadPaiertDavincci/Tazamon./raw/main/downloads/Tazamon-1.0.0-win-arm64-Setup.exe`
 
 ---
 
@@ -55,11 +55,11 @@
 
 | المعمارية التفصيلية | المعالجات المدعومة | الصيغة | الحجم | التحميل المباشر |
 | :--- | :--- | :---: | :---: | :---: |
-| **`osx-arm64`** (Apple Silicon) | شرائح **M1 / M2 / M3 / M4** | `.zip` | `48.96 MB` | [![تحميل macOS Apple Silicon](https://img.shields.io/badge/⬇_تحميل_مباشر-macOS_Apple_Silicon_(.zip)-EA580C?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-macos-arm64.zip) |
-| **`osx-x64`** (Intel Mac) | معالجات **Intel 64-bit** | `.zip` | `50.86 MB` | [![تحميل macOS Intel x64](https://img.shields.io/badge/⬇_تحميل_مباشر-macOS_Intel_x64_(.zip)-1D4ED8?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-macos-x64.zip) |
+| **`osx-arm64`** (Apple Silicon) | شرائح **M1 / M2 / M3 / M4** | `.zip` | `48.96 MB` | [![تحميل macOS Apple Silicon](https://img.shields.io/badge/⬇_تحميل_مباشر-macOS_Apple_Silicon_(.zip)-EA580C?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./raw/main/downloads/Tazamon-1.0.0-macos-arm64.zip) |
+| **`osx-x64`** (Intel Mac) | معالجات **Intel 64-bit** | `.zip` | `50.86 MB` | [![تحميل macOS Intel x64](https://img.shields.io/badge/⬇_تحميل_مباشر-macOS_Intel_x64_(.zip)-1D4ED8?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./raw/main/downloads/Tazamon-1.0.0-macos-x64.zip) |
 
-- **رابط `osx-arm64` المباشر:** `https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-macos-arm64.zip`
-- **رابط `osx-x64` المباشر:** `https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-macos-x64.zip`
+- **رابط `osx-arm64` المباشر:** `https://github.com/dreadPaiertDavincci/Tazamon./raw/main/downloads/Tazamon-1.0.0-macos-arm64.zip`
+- **رابط `osx-x64` المباشر:** `https://github.com/dreadPaiertDavincci/Tazamon./raw/main/downloads/Tazamon-1.0.0-macos-x64.zip`
 
 ---
 
@@ -67,13 +67,13 @@
 
 | المعمارية التفصيلية | الأجهزة والتوزيعات المدعومة | الصيغة | الحجم | التحميل المباشر |
 | :--- | :--- | :---: | :---: | :---: |
-| **`linux-x64`** (AMD64 / x86_64) | أجهزة سطح المكتب والخوادم القياسية | `.zip` | `47.37 MB` | [![تحميل Linux x64](https://img.shields.io/badge/⬇_تحميل_مباشر-Linux_x64_(.zip)-EA580C?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-linux-x64.zip) |
-| **`linux-arm64`** (AArch64) | أجهزة ARM64 (مثل Raspberry Pi وAsahi/ARM) | `.zip` | `45.36 MB` | [![تحميل Linux ARM64](https://img.shields.io/badge/⬇_تحميل_مباشر-Linux_ARM64_(.zip)-1D4ED8?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-linux-arm64.zip) |
+| **`linux-x64`** (AMD64 / x86_64) | أجهزة سطح المكتب والخوادم القياسية | `.zip` | `47.37 MB` | [![تحميل Linux x64](https://img.shields.io/badge/⬇_تحميل_مباشر-Linux_x64_(.zip)-EA580C?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./raw/main/downloads/Tazamon-1.0.0-linux-x64.zip) |
+| **`linux-arm64`** (AArch64) | أجهزة ARM64 (مثل Raspberry Pi وAsahi/ARM) | `.zip` | `45.36 MB` | [![تحميل Linux ARM64](https://img.shields.io/badge/⬇_تحميل_مباشر-Linux_ARM64_(.zip)-1D4ED8?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./raw/main/downloads/Tazamon-1.0.0-linux-arm64.zip) |
 
-- **رابط `linux-x64` المباشر:** `https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-linux-x64.zip`
-- **رابط `linux-arm64` المباشر:** `https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-linux-arm64.zip`
+- **رابط `linux-x64` المباشر:** `https://github.com/dreadPaiertDavincci/Tazamon./raw/main/downloads/Tazamon-1.0.0-linux-x64.zip`
+- **رابط `linux-arm64` المباشر:** `https://github.com/dreadPaiertDavincci/Tazamon./raw/main/downloads/Tazamon-1.0.0-linux-arm64.zip`
 
-> **أو تصفّح جميع ملفات الإصدار مباشرة من:** [صفحة الإصدارات الرسمية (Releases v1.0.0)](https://github.com/dreadPaiertDavincci/Tazamon./releases/tag/v1.0.0)
+> **أو تصفّح جميع ملفات الإصدار مباشرة من:** [تصفّح مجلد الملفات التنفيذية (`downloads/`)](https://github.com/dreadPaiertDavincci/Tazamon./tree/main/downloads)
 
 ---
 
