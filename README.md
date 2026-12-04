@@ -1,68 +1,120 @@
+<div align="center">
+
+<img src="assets/logo.png" alt="Tazamon Logo" width="84" height="84" />
+
+# تزامن — Tazamon
+
+**منسّق اجتماعات الفرق العالمية الذكي — يعمل بدون إنترنت بالكامل وبخصوصية تامة**
+
+[![Version](https://img.shields.io/badge/Version-v1.0.0_Final-EA580C?style=for-the-badge)](https://github.com/dreadPaiertDavincci/Tazamon./releases/tag/v1.0.0)
+[![.NET 10](https://img.shields.io/badge/.NET-10.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![Avalonia UI](https://img.shields.io/badge/Avalonia_UI-12.1-8B44AC?style=for-the-badge)](https://avaloniaui.net/)
+[![ML.NET](https://img.shields.io/badge/ML.NET-FastTree-16A34A?style=for-the-badge)](https://dotnet.microsoft.com/apps/machinelearning-ai/ml-dotnet)
+[![Platforms](https://img.shields.io/badge/OS-Windows_%7C_macOS_%7C_Linux-18181B?style=for-the-badge)](#تحميل-الحزم-التنفيذية-حسب-النظام-والمعمارية)
+[![Offline](https://img.shields.io/badge/Privacy-100%25_Offline_%C2%B7_Zero_Telemetry-0EA5E9?style=for-the-badge)](#المزايا-والمعمارية)
+
+<p>
+  <a href="#تحميل-الحزم-التنفيذية-حسب-النظام-والمعمارية">التحميل المباشر</a> •
+  <a href="#المزايا-والمعمارية">المزايا والمعمارية</a> •
+  <a href="#دليل-التثبيت-والتشغيل">دليل التثبيت</a> •
+  <a href="#التحقق-الأمني-sha-256-checksums">بصمات SHA-256</a> •
+  <a href="#ملاحظات-الإصدار-v100-final">ملاحظات الإصدار</a>
+</p>
+
+<br />
+
+<img src="assets/image.png" alt="واجهة تطبيق تزامن" width="920" />
+
+</div>
+
+---
+
 <div dir="rtl" align="right">
 
-# تزامن (Tazamon) — الإصدار 1.0.0
-
-**منسّق اجتماعات الفرق العالمية الذكي — يعمل بدون إنترنت بالكامل (100% Offline) وبخصوصية تامة.**
-
-تطبيق سطح مكتب أصلي مبني بتقنيات **.NET 10** و**Avalonia UI** و**ML.NET**، يساعدك على جدولة اجتماعات فريقك الموزّع عبر مختلف المناطق الزمنية من خلال شريط زمني مرئي على مدار 24 ساعة، مع حماية صارمة لساعات النوم، ونظام عدالة لتوزيع المواعيد خارج الدوام، وترتيب ذكي لأفضل الأوقات على جهازك مباشرة.
-
-> **ملاحظة:** هذا المستودع العام مخصّص لنشر **الإصدارات الرسمية (Releases)** ودليل الاستخدام والتثبيت فقط.
+> **ملاحظة:** هذا المستودع العام مخصّص لنشر **الإصدارات الرسمية (Releases)**، ملفات التثبيت، وبصمات الأمان **`SHA-256`** لجميع الأنظمة والمعماريات.
 
 ---
 
-## المزايا الرئيسية في الإصدار `v1.0.0`
+## تحميل الحزم التنفيذية حسب النظام والمعمارية
 
-- **مؤشر زمني مرئي 24 ساعة:** استعراض يوم كل عضو في الفريق مرتبطاً بتوقيتك المحلي في شاشة واحدة مع تحديث لحظي.
-- **حماية صارمة لأوقات النوم (Strict Sleep Shield):** يمنع المحرك جدولة أي اجتماع خلال ساعات نوم أي عضو وينبّهك فوراً باسمه.
-- **محرك توصيات ذكي على جهازك (`SmartSchedulerML`):** يقيّم أوقات التداخل باستخدام **FastTree ML** بناءً على راحة ساعات العمل والعدالة الدورية (100% لذروة الدوام).
-- **دقة التوقيت الصيفي (IANA):** حساب ديناميكي لفروق التوقيت والتوقيت الصيفي والشتوي لأي تاريخ مستقبلي وفق قواعد IANA الرسمية.
-- **تصدير بنقرة واحدة:** تصدير ملفات `.ics`، فتح حجز **Google Calendar** مباشرة، أو نسخ ملخص منسق لـ **Slack** و**Microsoft Teams**.
-- **خصوصية كاملة (Zero Telemetry):** جميع البيانات محفوظة محلياً في قاعدة بيانات SQLite على جهازك ولا يتم إرسال أي بيانات للخارج.
+جميع الحزم **مستقلة بالكامل (Self-Contained)** وتضم بيئة تشغيل `.NET 10` ومكتبات `Avalonia` و`SQLite` و`ML.NET` بداخلها — **لا تحتاج لتثبيت أي برامج إضافية**.
 
----
+### 1. نظام Windows (`Windows 10 / 11`)
 
-## تحميل الإصدار الرسمي (`v1.0.0`)
+| المعمارية التفصيلية | المعالجات المدعومة | الصيغة | الحجم | رابط التحميل المباشر |
+| :--- | :--- | :---: | :---: | :--- |
+| **`win-x64`** (64-bit) | معالجات **Intel** و**AMD** القياسية | مثبّت قياسي (`Setup.exe`) | `44.35 MB` | [![Download Win x64](https://img.shields.io/badge/Download-Windows_x64_Setup.exe-EA580C?style=flat-square&logo=windows)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-win-x64-Setup.exe) |
+| **`win-arm64`** (ARM 64-bit) | أجهزة **Snapdragon / Copilot+ PC** | مثبّت قياسي (`Setup.exe`) | `41.88 MB` | [![Download Win ARM64](https://img.shields.io/badge/Download-Windows_ARM64_Setup.exe-27272A?style=flat-square&logo=windows)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-win-arm64-Setup.exe) |
 
-جميع الحزم **مستقلة تماماً (Self-Contained)** وتحتوي على بيئة `.NET 10` ولا تتطلب تثبيت أي متطلبات مسبقة.
-
-| النظام | المعمارية | الصيغة | الحجم | رابط التحميل المباشر |
-| :--- | :--- | :--- | :---: | :--- |
-| **Windows** | `x64` (Intel / AMD) | مثبّت قياسي (`Setup.exe`) | `44.35 MB` | [تحميل Windows x64](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-win-x64-Setup.exe) |
-| **Windows** | `ARM64` (Snapdragon / ARM) | مثبّت قياسي (`Setup.exe`) | `41.88 MB` | [تحميل Windows ARM64](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-win-arm64-Setup.exe) |
-| **macOS** | `Apple Silicon` (`M1–M4 / ARM64`) | حزمة مضغوطة (`.zip`) | `48.96 MB` | [تحميل macOS Apple Silicon](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-macos-arm64.zip) |
-| **macOS** | `Intel` (`x64`) | حزمة مضغوطة (`.zip`) | `50.86 MB` | [تحميل macOS Intel x64](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-macos-x64.zip) |
-| **Linux** | `x64` (`glibc 2.31+`) | حزمة مضغوطة (`.zip`) | `47.37 MB` | [تحميل Linux x64](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-linux-x64.zip) |
-| **Linux** | `ARM64` (`AArch64`) | حزمة مضغوطة (`.zip`) | `45.36 MB` | [تحميل Linux ARM64](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-linux-arm64.zip) |
+- **رابط `win-x64` المباشر:** `https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-win-x64-Setup.exe`
+- **رابط `win-arm64` المباشر:** `https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-win-arm64-Setup.exe`
 
 ---
 
-## طريقة التثبيت والتشغيل
+### 2. نظام macOS (`macOS 12.0 Monterey+`)
 
-### 1. Windows (10 / 11)
-1. حمّل ملف المثبّت المناسب لمعالج جهازك (`x64` أو `ARM64`).
-2. شغّل ملف `Setup.exe` واتبع خطوات معالج التثبيت (**Next ← Next ← Install**).
-3. سيتم تثبيت التطبيق وإنشاء اختصار على **سطح المكتب** و**قائمة ابدأ** تلقائياً، مع دعم إلغاء التثبيت من إعدادات Windows.
+| المعمارية التفصيلية | المعالجات المدعومة | الصيغة | الحجم | رابط التحميل المباشر |
+| :--- | :--- | :---: | :---: | :--- |
+| **`osx-arm64`** (Apple Silicon) | شرائح **M1 / M2 / M3 / M4** | حزمة `.zip` | `48.96 MB` | [![Download macOS ARM64](https://img.shields.io/badge/Download-macOS_Apple_Silicon_.zip-EA580C?style=flat-square&logo=apple)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-macos-arm64.zip) |
+| **`osx-x64`** (Intel Mac) | معالجات **Intel 64-bit** | حزمة `.zip` | `50.86 MB` | [![Download macOS x64](https://img.shields.io/badge/Download-macOS_Intel_x64_.zip-27272A?style=flat-square&logo=apple)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-macos-x64.zip) |
 
-### 2. macOS (12.0 Monterey وما فوق)
-1. حمّل نسخة `Apple Silicon` (لمعالجات M1–M4) أو `Intel` (x64).
-2. فك ضغط ملف `.zip` ثم افتح الطرفية (**Terminal**) في مجلد التحميل ونفّذ:
-   ```bash
-   chmod +x Tazamon && ./Tazamon
-   ```
-   *(في حال ظهور تنبيه Gatekeeper في المرة الأولى: افتح System Settings ← Privacy & Security واضغط Allow Anyway).*
-
-### 3. Linux (Ubuntu / Debian / Fedora / Arch)
-1. حمّل الحزمة المناسبة لمعمارية جهازك (`x64` أو `ARM64`).
-2. فك الضغط وأعطِ صلاحية التشغيل ثم شغّل التطبيق:
-   ```bash
-   unzip Tazamon-1.0.0-linux-x64.zip && chmod +x Tazamon && ./Tazamon
-   ```
+- **رابط `osx-arm64` المباشر:** `https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-macos-arm64.zip`
+- **رابط `osx-x64` المباشر:** `https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-macos-x64.zip`
 
 ---
 
-## بصمات التحقق الأمني (`SHA-256 Checksums`)
+### 3. نظام Linux (`glibc 2.31+ · Ubuntu / Debian / Fedora / Arch`)
 
-يمكنك التحقق من سلامة الملفات المحمّلة ومطابقتها للأصل عبر بصمات `SHA-256` التالية:
+| المعمارية التفصيلية | الأجهزة والتوزيعات المدعومة | الصيغة | الحجم | رابط التحميل المباشر |
+| :--- | :--- | :---: | :---: | :--- |
+| **`linux-x64`** (AMD64 / x86_64) | أجهزة سطح المكتب والخوادم القياسية | حزمة `.zip` | `47.37 MB` | [![Download Linux x64](https://img.shields.io/badge/Download-Linux_x64_.zip-EA580C?style=flat-square&logo=linux)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-linux-x64.zip) |
+| **`linux-arm64`** (AArch64) | أجهزة ARM64 (مثل Raspberry Pi وAsahi/ARM) | حزمة `.zip` | `45.36 MB` | [![Download Linux ARM64](https://img.shields.io/badge/Download-Linux_ARM64_.zip-27272A?style=flat-square&logo=linux)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-linux-arm64.zip) |
+
+- **رابط `linux-x64` المباشر:** `https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-linux-x64.zip`
+- **رابط `linux-arm64` المباشر:** `https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.0/Tazamon-1.0.0-linux-arm64.zip`
+
+---
+
+## المزايا والمعمارية
+
+```mermaid
+flowchart LR
+    A["أعضاء الفريق والمدن\n(بحث ثنائي اللغة)"] --> B["محرك IANA للتوقيت\n+ درع حماية النوم"]
+    B --> C["نموذج SmartSchedulerML\n(FastTree على جهازك)"]
+    C --> D["الجدولة والتصدير\n(.ics / Google Calendar / Slack)"]
+```
+
+- **شريط زمني مرئي 24 ساعة:** عرض متزامن لأوقات العمل، خارج الدوام، والنوم لجميع أعضاء الفريق على شاشة واحدة.
+- **حماية صارمة لأوقات النوم:** يمنع المحرك الحجز أثناء ساعات نوم أي مشارك مع تنبيه فوري باسمه.
+- **ذكاء اصطناعي محلي (`SmartSchedulerML`):** يقيّم أوقات التداخل حسب الراحة الحيوية والعدالة الدورية (100% لذروة الدوام).
+- **دقة التوقيت الصيفي (DST):** حساب ديناميكي حسب قواعد IANA الرسمية لأي تاريخ مستقبلي.
+- **تخزين محلي آمن:** قاعدة بيانات SQLite خاصة على جهازك (`Zero Telemetry` و`100% Offline`).
+
+---
+
+## دليل التثبيت والتشغيل
+
+### Windows
+1. حمّل ملف المثبّت (`Setup.exe`) المطابق لمعالج جهازك.
+2. شغّل الملف واتبع المعالج (**Next ← Next ← Install**).
+3. يُثبّت التطبيق مع اختصار على **سطح المكتب** و**قائمة ابدأ** ومزيل تثبيت رسمي.
+
+### macOS
+```bash
+unzip Tazamon-1.0.0-macos-arm64.zip   # أو نسخه x64 لـ Intel
+chmod +x Tazamon && ./Tazamon
+```
+> إذا ظهر تنبيه Gatekeeper في المرة الأولى، افتح **System Settings ← Privacy & Security** واختر **Allow Anyway**.
+
+### Linux
+```bash
+unzip Tazamon-1.0.0-linux-x64.zip     # أو نسخة arm64
+chmod +x Tazamon && ./Tazamon
+```
+
+---
+
+## التحقق الأمني (`SHA-256 Checksums`)
 
 | الملف | البصمة (`SHA-256`) |
 | :--- | :--- |
@@ -73,14 +125,36 @@
 | `Tazamon-1.0.0-linux-x64.zip` | `9B34E14663A4A74438F089D102FAC13664E32B45AA9E95438A7BDBC1784D3488` |
 | `Tazamon-1.0.0-linux-arm64.zip` | `5CDEBE93E895771FFB726EB777214F9C8A7F69AC934755EE1C63D5FF23065BCE` |
 
+<details>
+<summary>أوامر فحص البصمات محلياً (Windows / macOS / Linux)</summary>
+
+**Windows (PowerShell):**
+```powershell
+Get-FileHash .\Tazamon-1.0.0-win-x64-Setup.exe -Algorithm SHA256
+```
+
+**Linux / macOS:**
+```bash
+sha256sum -c SHA256SUMS.txt
+# أو على macOS:
+shasum -a 256 -c SHA256SUMS.txt
+```
+
+</details>
+
 ---
 
 ## ملاحظات الإصدار (`v1.0.0 Final`)
 
+<details open>
+<summary>تفاصيل ما يتضمنه الإصدار الأول النهائي</summary>
+
 - **حماية صارمة لأوقات النوم:** منع الجدولة تلقائياً أثناء ساعات نوم أي عضو مع تنبيه فوري.
 - **محرك `SmartSchedulerML`:** ترتيب ذكي لأفضل الفترات المشتركة مع مراعاة العدالة الدورية.
-- **إعداد أولي سريع:** شاشة ترحيب أنيقة وإعداد سريع في ثوانٍ لضبط مدينتك ومنطقتك الزمنية عند التشغيل الأول.
+- **إعداد أولي سريع:** شاشة ترحيب أنيقة وإعداد سريع في ثوانٍ عند التشغيل الأول.
 - **تصدير التقويم والدعوات:** دعم `.ics` وGoogle Calendar وSlack وTeams بنقرة واحدة.
 - **بحث ثنائي اللغة:** بحث فوري عن الدول والمدن بالعربية والإنجليزية مع ضبط تلقائي لـ IANA Timezone.
+
+</details>
 
 </div>
