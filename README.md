@@ -6,7 +6,7 @@
 
 **منسّق اجتماعات الفرق العالمية الذكي — يعمل بدون إنترنت بالكامل وبخصوصية تامة**
 
-[![Version](https://img.shields.io/badge/Version-v1.0.5_Final-EA580C?style=for-the-badge)](https://github.com/dreadPaiertDavincci/Tazamon./releases/tag/v1.0.5)
+[![Version](https://img.shields.io/badge/Version-v1.0.6_Final-EA580C?style=for-the-badge)](https://github.com/dreadPaiertDavincci/Tazamon./releases/tag/v1.0.6)
 [![.NET 10](https://img.shields.io/badge/.NET-10.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![Avalonia UI](https://img.shields.io/badge/Avalonia_UI-12.1-8B44AC?style=for-the-badge)](https://avaloniaui.net/)
 [![ML.NET](https://img.shields.io/badge/ML.NET-FastTree-16A34A?style=for-the-badge)](https://dotnet.microsoft.com/apps/machinelearning-ai/ml-dotnet)
@@ -43,38 +43,38 @@
 
 | المعمارية | المعالجات المدعومة | الصيغة | التحميل المباشر |
 | :--- | :--- | :---: | :---: |
-| <code dir="ltr">win-x64</code> | معالجات **Intel** و**AMD** (64-bit) | <code dir="ltr">Setup.exe</code> | [![Download Windows x64](https://img.shields.io/badge/Download-Windows_x64_(.exe)-EA580C?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.5/Tazamon-1.0.5-win-x64-Setup.exe) |
-| <code dir="ltr">win-arm64</code> | أجهزة **Snapdragon / Copilot+ PC** | <code dir="ltr">Setup.exe</code> | [![Download Windows ARM64](https://img.shields.io/badge/Download-Windows_ARM64_(.exe)-1D4ED8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.5/Tazamon-1.0.5-win-arm64-Setup.exe) |
+| <code dir="ltr">win-x64</code> | معالجات **Intel** و**AMD** (64-bit) | <code dir="ltr">Setup.exe</code> | [![Download Windows x64](https://img.shields.io/badge/Download-Windows_x64_(.exe)-EA580C?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.6/Tazamon-1.0.6-win-x64-Setup.exe) |
+| <code dir="ltr">win-arm64</code> | أجهزة **Snapdragon / Copilot+ PC** | <code dir="ltr">Setup.exe</code> | [![Download Windows ARM64](https://img.shields.io/badge/Download-Windows_ARM64_(.exe)-1D4ED8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.6/Tazamon-1.0.6-win-arm64-Setup.exe) |
 
 ### 2. نظام macOS (`macOS 12.0 Monterey+`)
 
 | المعمارية | المعالجات المدعومة | الصيغة | التحميل المباشر |
 | :--- | :--- | :---: | :---: |
-| <code dir="ltr">osx-arm64</code> | شرائح **Apple Silicon (M1–M4)** | <code dir="ltr">.dmg</code> | [![Download macOS ARM64](https://img.shields.io/badge/Download-macOS_Apple_Silicon_(.dmg)-EA580C?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.5/Tazamon-1.0.5-macos-arm64.dmg) |
-| <code dir="ltr">osx-x64</code> | معالجات **Intel Mac (64-bit)** | <code dir="ltr">.dmg</code> | [![Download macOS x64](https://img.shields.io/badge/Download-macOS_Intel_x64_(.dmg)-1D4ED8?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.5/Tazamon-1.0.5-macos-x64.dmg) |
+| <code dir="ltr">osx-arm64</code> | شرائح **Apple Silicon (M1–M4)** | <code dir="ltr">.dmg</code> | [![Download macOS ARM64](https://img.shields.io/badge/Download-macOS_Apple_Silicon_(.dmg)-EA580C?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.6/Tazamon-1.0.6-macos-arm64.dmg) |
+| <code dir="ltr">osx-x64</code> | معالجات **Intel Mac (64-bit)** | <code dir="ltr">.dmg</code> | [![Download macOS x64](https://img.shields.io/badge/Download-macOS_Intel_x64_(.dmg)-1D4ED8?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.6/Tazamon-1.0.6-macos-x64.dmg) |
 
 ### 3. نظام Linux (`Ubuntu / Debian`)
 
 | المعمارية | الأجهزة والتوزيعات المدعومة | الصيغة | التحميل المباشر |
 | :--- | :--- | :---: | :---: |
-| <code dir="ltr">linux-amd64</code> | أجهزة سطح المكتب والخوادم (<code dir="ltr">x86_64</code>) | <code dir="ltr">.deb</code> | [![Download Linux amd64](https://img.shields.io/badge/Download-Linux_amd64_(.deb)-EA580C?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.5/Tazamon-1.0.5-linux-amd64.deb) |
-| <code dir="ltr">linux-arm64</code> | أجهزة **ARM64 / AArch64** | <code dir="ltr">.deb</code> | [![Download Linux ARM64](https://img.shields.io/badge/Download-Linux_ARM64_(.deb)-1D4ED8?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.5/Tazamon-1.0.5-linux-arm64.deb) |
+| <code dir="ltr">linux-amd64</code> | أجهزة سطح المكتب والخوادم (<code dir="ltr">x86_64</code>) | <code dir="ltr">.deb</code> | [![Download Linux amd64](https://img.shields.io/badge/Download-Linux_amd64_(.deb)-EA580C?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.6/Tazamon-1.0.6-linux-amd64.deb) |
+| <code dir="ltr">linux-arm64</code> | أجهزة **ARM64 / AArch64** | <code dir="ltr">.deb</code> | [![Download Linux ARM64](https://img.shields.io/badge/Download-Linux_ARM64_(.deb)-1D4ED8?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.6/Tazamon-1.0.6-linux-arm64.deb) |
 
 <details>
 <summary>عرض الروابط المباشرة للتحميل عبر سطر الأوامر (Direct URLs)</summary>
 
 ```text
-Windows x64   : https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.5/Tazamon-1.0.5-win-x64-Setup.exe
-Windows ARM64 : https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.5/Tazamon-1.0.5-win-arm64-Setup.exe
-macOS ARM64   : https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.5/Tazamon-1.0.5-macos-arm64.dmg
-macOS Intel   : https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.5/Tazamon-1.0.5-macos-x64.dmg
-Linux amd64   : https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.5/Tazamon-1.0.5-linux-amd64.deb
-Linux ARM64   : https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.5/Tazamon-1.0.5-linux-arm64.deb
+Windows x64   : https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.6/Tazamon-1.0.6-win-x64-Setup.exe
+Windows ARM64 : https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.6/Tazamon-1.0.6-win-arm64-Setup.exe
+macOS ARM64   : https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.6/Tazamon-1.0.6-macos-arm64.dmg
+macOS Intel   : https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.6/Tazamon-1.0.6-macos-x64.dmg
+Linux amd64   : https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.6/Tazamon-1.0.6-linux-amd64.deb
+Linux ARM64   : https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.6/Tazamon-1.0.6-linux-arm64.deb
 ```
 
 </details>
 
-> **صفحة الإصدارات الرسمية الكاملة:** [Releases v1.0.5](https://github.com/dreadPaiertDavincci/Tazamon./releases/tag/v1.0.5)
+> **صفحة الإصدارات الرسمية الكاملة:** [Releases v1.0.6](https://github.com/dreadPaiertDavincci/Tazamon./releases/tag/v1.0.6)
 
 ---
 
@@ -109,7 +109,7 @@ flowchart LR
 
 ### Linux (Ubuntu / Debian)
 ```bash
-sudo apt install ./Tazamon-1.0.5-linux-amd64.deb
+sudo apt install ./Tazamon-1.0.6-linux-amd64.deb
 tazamon
 ```
 
@@ -117,14 +117,14 @@ tazamon
 
 ## التحقق الأمني (`SHA-256 Checksums`)
 
-تُرفق بصمات <code dir="ltr">SHA-256</code> في ملف [SHA256SUMS.txt](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.5/SHA256SUMS.txt) للتحقق من سلامة الملفات بعد التحميل:
+تُرفق بصمات <code dir="ltr">SHA-256</code> في ملف [SHA256SUMS.txt](https://github.com/dreadPaiertDavincci/Tazamon./releases/download/v1.0.6/SHA256SUMS.txt) للتحقق من سلامة الملفات بعد التحميل:
 
 <details>
 <summary>أوامر فحص البصمات محلياً (Windows / macOS / Linux)</summary>
 
 **Windows (PowerShell):**
 ```powershell
-Get-FileHash .\Tazamon-1.0.5-win-x64-Setup.exe -Algorithm SHA256
+Get-FileHash .\Tazamon-1.0.6-win-x64-Setup.exe -Algorithm SHA256
 ```
 
 **Linux / macOS:**
@@ -138,7 +138,7 @@ shasum -a 256 -c SHA256SUMS.txt
 
 ---
 
-## ملاحظات الإصدار (`v1.0.5 Final`)
+## ملاحظات الإصدار (`v1.0.6 Final`)
 
 <details open>
 <summary>تفاصيل ما يتضمنه الإصدار الأول النهائي</summary>
